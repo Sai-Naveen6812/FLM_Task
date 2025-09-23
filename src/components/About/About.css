@@ -1,0 +1,86 @@
+.about{
+    background: linear-gradient(135deg, #0f1419 0%, #1a202c 50%, #2d3748 100%);
+    height: 550px;
+}
+
+.container>section{
+    width: 48%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    color: #fff;
+}
+
+.container{
+    display: flex;
+    height: 95%;
+    justify-content: space-evenly;
+    padding: 30px;
+}
+
+.line{
+    background-color: #0ea5e9;
+    height: 4px;
+    width: 15%;
+    border-radius: 20px;
+}
+
+.about-con, .services__description{
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 20px;
+    color: #64748b;
+}
+
+.about-title, .services__title{
+    font-size: xxx-large;
+    font-weight: 600;
+    font-family: sans-serif;
+    color: #fff;
+}
+
+.about__skills-title{
+    font-size: xx-large;
+    font-weight: 400;
+    text-align: center;
+    font-family: sans-serif;
+    color: #0ea5e9;
+}
+
+.key-skills{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.about__skills-grid{
+    width: 80%;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    top: 15px;
+}
+
+
+.about__skill-item{
+    border: 2px solid #64748b;
+    border-radius: 10px;
+    padding: 18px 26px;
+    display: flex;
+    font-size: 20px;
+    font-family: sans-serif;
+    font-weight: 300;
+    cursor: pointer;
+    background: linear-gradient(145deg, #1a202c, #2d3748)
+}
+
+.about__skill-icon{
+    position: relative;
+    bottom: 2px;
+    right: 8px;
+}
