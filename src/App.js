@@ -1,20 +1,10 @@
 import './App.css';
-import About from './components/About/About';
-import Footer from './components/Footer/Footer';
-import Hero from './components/Hero/Hero';
-import Nav from './components/Navbar/Nav';
-import Servicess from './components/Servicess/Servicess';
-import Testimonials from './components/Testimonials/Testimonials';
+import Company from './components/Company'
 
 function App() {
   return (
     <div className="App">
-      <Nav />
-      <Hero />
-      <About />
-      <Servicess />
-      <Testimonials />
-      <Footer />
+      <Company/>
     </div>
   );
 }

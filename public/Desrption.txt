@@ -1,0 +1,45 @@
+1. Walkthrough of the Code
+
+Overall Structure
+
+The app is a React single-page frontend built using functional components and hooks.
+File: App.jsx
+ This is the main component
+
+File: App.css
+ Contains all the UI styling such as layout, table design, button styles, and responsive adjustments.
+
+File: Company.jsx
+ Fetching data from an API (or using mock data)
+ Handling filters, search, sorting, and pagination
+ Rendering a responsive UI table of companies
+ Managing all UI states (loading/error/data)
+
+2. Demonstration of Working Screens
+
+Home Screen:
+ Displays “Company Explorer” title and filter options.
+ Shows a table of company data (Name, Location, Industry, Employees).
+
+Filtering & Searching:
+ Type a keyword like “Fintech” → instantly filters companies.
+ Select “Mumbai” → only shows companies from Mumbai.
+ Choose industry = “SaaS” → shows SaaS companies only.
+
+Sorting:
+ Change dropdown A→Z or Z→A → reorders the company list alphabetically.
+
+Pagination:
+ Shows 5 companies per page.
+ Click “Next” or “Prev” to navigate between pages.
+
+Loading & Error Handling:
+ Displays “Loading…” while fetching.
+ If API fails, mock data automatically loads.
+
+3. Approach & Key Decisions
+Approach
+ Component-based: A single reusable React component managing all logic and UI.
+ Declarative State Management: All UI is derived from React state using hooks.
+ Performance Optimized: useMemo() and useDebounced() prevent unnecessary re-renders.
+ Graceful Fallbacks: Mock data ensures app always works, even offline.
